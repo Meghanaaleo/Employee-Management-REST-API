@@ -59,7 +59,7 @@ pip install -r requirements.txt
 For Windows PowerShell:
 
 ```powershell
-$env:JWT_SECRET_KEY = "your-own-secret-key"
+$env:JWT_SECRET_KEY = (python -c "import secrets; print(secrets.token_hex(32))")
 ```
 
 5. Start the application:
